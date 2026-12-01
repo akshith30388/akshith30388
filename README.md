@@ -1,201 +1,320 @@
 
 <div align="center">
 
-# Pola Akshith
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:172554,100:1E3A8A&height=180&section=header&text=POLA%20AKSHITH&fontSize=46&fontColor=FFFFFF&fontAlignY=40&desc=SOFTWARE%20ENGINEERING%20%7C%20BACKEND%20SYSTEMS%20%7C%20AI&descSize=14&descAlignY=68" width="100%" />
 
-### Java Backend Developer | Spring Boot | Microservices | Cloud-Native Engineering
+### Software Engineering | Backend Engineering | Distributed Systems
 
-Building scalable backend systems and exploring the intersection of **Cloud Engineering and Artificial Intelligence**.
+**Java · Spring Boot · Microservices · Algorithms · Cloud · AI Engineering**
 
-[![GitHub](https://img.shields.io/badge/GitHub-akshith30388-181717?style=flat&logo=github)](https://github.com/akshith30388)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/akshith-pola-b83936346/)
-[![Java](https://img.shields.io/badge/Java-21-orange?style=flat&logo=openjdk)](https://www.java.com/)
-[![Spring Boot](https://img.shields.io/badge/Spring_Boot-Backend-6DB33F?style=flat&logo=springboot)](https://spring.io/projects/spring-boot)
+Engineering scalable backend systems. Solving complex problems. Building intelligent applications.
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Spring+Boot+%26+Microservices+Enthusiast;Exploring+AI+Engineering+%26+Generative+AI;Learning+Spring+AI+%26+RAG;Building+Cloud-Native+Applications" alt="Typing SVG" />
+<a href="https://github.com/akshith30388">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/akshith-pola-b83936346/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:akshithpola36@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&lines=Engineering+Backend+Systems+with+Java;Designing+Microservices+with+Spring+Boot;Algorithmic+Problem+Solving;Building+AI-Powered+Applications+with+Spring+AI;Exploring+Distributed+Systems+%26+Cloud+Engineering" />
 
 </div>
 
 ---
 
-## About Me
+## About
 
 I'm a Computer Science undergraduate at **Koneru Lakshmaiah Education Foundation (KLEF)**, specializing in **Cloud Native Application Engineering and DevOps**.
 
-My primary focus is backend engineering with Java and Spring Boot. I enjoy designing RESTful services, developing microservices-based applications, working with relational databases, and deploying applications using modern cloud-native technologies.
+My engineering focus spans backend application development, microservices architecture, algorithmic problem-solving and cloud infrastructure.
 
-Alongside backend engineering, I'm actively exploring **Artificial Intelligence and Generative AI**, particularly Spring AI, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), embeddings and vector databases.
+I work primarily with Java and the Spring ecosystem, building backend applications with an emphasis on clean architecture, maintainability, service communication and reliable data management.
 
-I believe in learning by building real-world applications and continuously improving my understanding of software engineering and emerging technologies.
+I'm also working at the intersection of backend engineering and artificial intelligence, exploring how Spring AI, Large Language Models and Retrieval-Augmented Generation can be integrated into practical software applications.
 
-- **Education:** B.Tech in Computer Science and Engineering (2024–2028)
-- **Specialization:** Cloud Native Application Engineering and DevOps
-- **CGPA:** 9.84 / 10
-- **Primary Language:** Java
-- **Backend Focus:** Spring Boot, REST APIs and Microservices
-- **Exploring:** AI Engineering, Spring AI and Generative AI
+**Academic Details**
+
+| Detail | Information |
+|---|---|
+| Degree | B.Tech – Computer Science and Engineering |
+| Institution | Koneru Lakshmaiah Education Foundation |
+| Specialization | Cloud Native Application Engineering and DevOps |
+| Academic Period | 2024–2028 |
+| CGPA | 9.84 / 10 |
+| Primary Language | Java |
 
 ---
 
-## Technical Expertise
+## Technical Stack
+
+<div align="center">
 
 ### Programming Languages
 
-<p>
 <img src="https://skillicons.dev/icons?i=java,c,python" />
-</p>
 
-### Backend Development
+### Backend Engineering
 
-<p>
 <img src="https://skillicons.dev/icons?i=spring,hibernate,maven,postman" />
-</p>
 
-### Databases
+### Database Technologies
 
-<p>
 <img src="https://skillicons.dev/icons?i=mysql,postgres" />
-</p>
 
 ### Cloud & DevOps
 
-<p>
 <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,git,linux" />
-</p>
 
 ### Frontend Technologies
 
-<p>
 <img src="https://skillicons.dev/icons?i=react,nodejs,html,css,js,tailwind" />
-</p>
+
+</div>
 
 ---
 
-## Featured Projects
+## Engineering Focus
+
+### Backend & Distributed Systems
+
+- Java and object-oriented programming.
+- Spring Boot application development.
+- RESTful API design and implementation.
+- Microservices architecture.
+- API Gateway and service discovery.
+- Inter-service communication using OpenFeign.
+- Load balancing and distributed application design.
+- Spring Data JPA and Hibernate.
+
+### Algorithmic Problem Solving
+
+- Data Structures and Algorithms using Java.
+- Time and space complexity analysis.
+- Arrays, Strings and Linked Lists.
+- HashMap, HashSet and Collections.
+- Stacks, Queues and Priority Queues.
+- Trees, Binary Search and Heaps.
+- Sliding Window and Two Pointers.
+- Recursion and Backtracking.
+- Dynamic Programming.
+- Monotonic Stack and Greedy Algorithms.
+
+### Cloud & DevOps Engineering
+
+- AWS EC2 and cloud infrastructure.
+- Docker and containerization.
+- Kubernetes and orchestration.
+- CI/CD with GitHub Actions.
+- Git-based version control.
+- Application deployment and environment configuration.
+
+---
+
+## Selected Projects
+
+Projects demonstrating practical engineering across backend systems, distributed architecture and AI-powered applications.
 
 ### 01. Feasto — Cloud-Native Food Ordering System
 
+<details>
+<summary><strong>Explore project architecture and implementation</strong></summary>
+
 A food ordering and restaurant management application designed using a microservices architecture.
 
-**Key Engineering Concepts**
-- Microservices-based backend architecture.
-- Independent services for Users, Products, Orders and Restaurant operations.
-- API Gateway for centralized request routing.
-- Eureka for service discovery.
-- OpenFeign for inter-service communication.
-- Load balancing and containerization.
+**Architecture and Components**
 
-**Tech Stack:** Java, Spring Boot, Spring Cloud, Eureka, OpenFeign, Docker.
+- User Service — Handles user-related operations.
+- Product Service — Manages product information.
+- Order Service — Handles order processing and workflows.
+- Restaurant Service — Supports restaurant-related operations.
+- API Gateway — Provides centralized request routing.
+- Eureka Server — Supports service discovery.
+- OpenFeign — Enables inter-service communication.
 
----
+**Engineering Concepts**
+
+- Independent microservices.
+- Service registration and discovery.
+- Load balancing.
+- REST-based communication.
+- Containerization and deployment.
+
+**Technology Stack**
+
+`Java` `Spring Boot` `Spring Cloud` `Eureka` `OpenFeign` `Docker`
+
+</details>
 
 ### 02. GigShield — Parametric Insurance Platform
 
+<details>
+<summary><strong>Explore project and hackathon achievement</strong></summary>
+
 An insurance platform concept designed to address income disruption challenges faced by gig workers.
 
-Developed as part of **HackFusion 2026 at JNTU Hyderabad**, securing **6th place**.
+**Engineering Contributions**
 
-**Key Engineering Concepts**
 - Backend development using Java and Spring Boot.
 - Business logic implementation for insurance workflows.
 - REST API-based application architecture.
-- Translating real-world problems into software solutions.
+- Translating a real-world problem into a practical software solution.
 
-**Tech Stack:** Java, Spring Boot, REST APIs.
+**Achievement**
 
----
+**6th Place — HackFusion 2026, JNTU Hyderabad.**
+
+**Technology Stack**
+
+`Java` `Spring Boot` `REST APIs`
+
+</details>
 
 ### 03. AI Knowledge Assistant — RAG-Based Application
 
+<details>
+<summary><strong>Explore AI architecture and implementation</strong></summary>
+
 An AI-powered knowledge assistant that retrieves relevant information from documents and generates context-aware responses.
 
-**Key Engineering Concepts**
-- Document ingestion, parsing and chunking.
-- Embedding generation and semantic search.
+**Core Components**
+
+- Document ingestion and parsing.
+- Text chunking and preprocessing.
+- Embedding generation.
+- Semantic retrieval and vector similarity search.
 - Retrieval-Augmented Generation (RAG).
-- Vector similarity search.
 - Source-aware response generation.
 - Local LLM integration using Ollama.
 
-**Tech Stack:** Java, Spring Boot, Spring AI, Ollama, PostgreSQL, pgvector.
+**Engineering Concepts**
 
----
+- Combining traditional backend services with AI capabilities.
+- Connecting external knowledge sources with LLMs.
+- Vector-based information retrieval.
+- Document-aware conversational systems.
+
+**Technology Stack**
+
+`Java` `Spring Boot` `Spring AI` `Ollama` `PostgreSQL` `pgvector`
+
+</details>
 
 ### 04. Peer Review & Collaborative System
 
-A collaborative platform designed to support structured peer reviews and authenticated user workflows.
+<details>
+<summary><strong>Explore application architecture and implementation</strong></summary>
 
-**Key Engineering Concepts**
-- RESTful API development.
+A collaborative application designed to support structured peer reviews and authenticated user workflows.
+
+**Core Features**
+
+- REST API development.
 - JWT-based authentication and authorization.
 - Relational database management.
-- Backend business logic implementation.
-- Containerized application deployment.
+- Backend business logic.
+- Collaborative application workflows.
+- Containerized development and deployment.
 
-**Tech Stack:** Java, Spring Boot, React, MySQL, JWT, Docker.
+**Technology Stack**
 
----
+`Java` `Spring Boot` `React` `MySQL` `JWT` `Docker`
 
-## AI & Generative AI — Currently Learning
-
-I'm expanding my backend engineering knowledge into AI application development, focusing on building practical AI-powered applications using the Java ecosystem.
-
-**Areas I'm Exploring**
-
-- **Spring AI:** Integrating AI capabilities into Spring Boot applications.
-- **Generative AI:** Understanding LLMs and their application development workflows.
-- **Retrieval-Augmented Generation (RAG):** Connecting LLMs with external knowledge sources.
-- **Embeddings:** Understanding semantic representations and similarity search.
-- **Vector Databases:** Exploring PostgreSQL with pgvector.
-- **Local LLMs:** Experimenting with Ollama and locally hosted models.
-- **AI Application Architecture:** Building applications that combine traditional backend services with AI capabilities.
-
-**Current AI Stack**
-
-<p>
-<img src="https://skillicons.dev/icons?i=spring,java,postgres" />
-</p>
-
-`Spring AI` · `Ollama` · `LLMs` · `RAG` · `Embeddings` · `pgvector`
+</details>
 
 ---
 
-## Core Engineering Interests
+## Algorithmic Problem Solving
 
-| Domain | Technologies & Concepts |
+<div align="center">
+
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-400%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+<a href="https://www.codechef.com/">
+<img src="https://img.shields.io/badge/CodeChef-2%20Star-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
+</a>
+
+</div>
+
+Consistent algorithmic practice is an important part of my engineering workflow.
+
+My problem-solving approach focuses on understanding constraints, identifying patterns, evaluating alternative approaches and optimizing time and space complexity.
+
+**Areas of Practice**
+
+| Category | Topics |
 |---|---|
-| Backend Engineering | Java, Spring Boot, REST APIs, Hibernate, JPA |
-| Microservices | Eureka, OpenFeign, API Gateway, Load Balancing |
-| Database Systems | MySQL, PostgreSQL, SQL |
-| Cloud Computing | AWS EC2 |
-| Containerization | Docker, Kubernetes |
-| CI/CD | GitHub Actions |
-| AI Engineering | Spring AI, LLMs, RAG, Embeddings, Ollama |
-| Vector Search | PostgreSQL, pgvector |
-| Problem Solving | Data Structures & Algorithms, OOP |
+| Linear Data Structures | Arrays, Strings, Linked Lists |
+| Collections | HashMap, HashSet, ArrayList |
+| Stack & Queue | Monotonic Stack, Deque, Priority Queue |
+| Trees | Binary Trees, BST, Traversals |
+| Searching | Binary Search, Search Space Reduction |
+| Algorithmic Patterns | Sliding Window, Two Pointers |
+| Advanced Techniques | Recursion, Backtracking, Dynamic Programming |
+
+---
+
+## AI Engineering & Generative AI
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
+<img src="https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LLMs-0F766E?style=for-the-badge" />
+
+</div>
+
+My current technical exploration focuses on integrating artificial intelligence into Java-based backend applications.
+
+**Key Areas**
+
+- **Spring AI:** AI integration within Spring Boot applications.
+- **Generative AI:** LLM fundamentals and application workflows.
+- **Retrieval-Augmented Generation:** Connecting LLMs with external knowledge.
+- **Embeddings:** Semantic representations and similarity search.
+- **Vector Databases:** PostgreSQL with pgvector.
+- **Local LLMs:** Running models locally using Ollama.
+- **AI Application Architecture:** Combining backend services with intelligent capabilities.
+
+**AI Technology Stack**
+
+`Spring AI` · `Ollama` · `LLMs` · `RAG` · `Embeddings` · `PostgreSQL` · `pgvector`
+
+---
+
+## Professional Development
+
+Areas of continued technical development:
+
+- Advanced Java and Spring Boot.
+- Distributed systems and microservices architecture.
+- Advanced data structures and algorithmic problem-solving.
+- Cloud infrastructure and Kubernetes.
+- CI/CD and deployment automation.
+- Generative AI and Spring AI.
+- RAG pipelines and vector databases.
 
 ---
 
 ## Achievements
 
-- **9.84 / 10 CGPA** — B.Tech in Computer Science and Engineering.
-- **6th Place — HackFusion 2026**, JNTU Hyderabad, with the GigShield project.
-- Building practical projects in backend engineering, microservices, cloud-native development and AI application development.
+<div align="center">
 
----
+<img src="https://img.shields.io/badge/CGPA-9.84%2F10-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/HackFusion_2026-6th_Place-7C3AED?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LeetCode-400%2B_Solved-FFA116?style=for-the-badge" />
+<img src="https://img.shields.io/badge/CodeChef-2_Star-5B4638?style=for-the-badge" />
 
-## Currently Exploring
-
-- Advanced Java and Spring Boot development.
-- Microservices architecture and distributed systems.
-- Kubernetes and container orchestration.
-- AWS cloud infrastructure and deployment.
-- CI/CD automation and DevOps practices.
-- Spring AI and Generative AI application development.
-- RAG pipelines, embeddings and vector databases.
-- Integrating LLMs into Java-based applications.
+</div>
 
 ---
 
@@ -207,7 +326,7 @@ I'm expanding my backend engineering knowledge into AI application development, 
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshith30388&layout=compact&hide_border=true&langs_count=8&theme=transparent" />
 
-<br/>
+<br/><br/>
 
 <img src="https://streak-stats.demolab.com?user=akshith30388&hide_border=true&theme=transparent" />
 
@@ -220,41 +339,43 @@ I'm expanding my backend engineering knowledge into AI application development, 
 <div align="center">
 
 <a href="https://gitshine.com/stats/akshith30388">
-  <img src="https://gitshine.com/card/akshith30388?theme=transparent" alt="Akshith's GitHub Contribution Statistics" width="100%" />
+<img src="https://gitshine.com/card/akshith30388?theme=transparent" alt="Akshith's GitHub Contribution Statistics" width="100%" />
 </a>
 
 </div>
 
 ---
 
-## Beyond Technology
+## Beyond Engineering
 
-Apart from software development, I enjoy photography, music and fitness. I believe consistency, curiosity and continuous learning are essential to becoming a better engineer.
+Outside software development, my interests include photography, music and fitness.
+
+I value consistency, curiosity, structured learning and continuous improvement.
 
 ---
 
-## Let's Connect
-
-I'm always interested in connecting with developers, exploring engineering opportunities and collaborating on meaningful projects.
+## Connect
 
 <div align="center">
 
+### Let's connect and build something meaningful.
+
 <a href="https://github.com/akshith30388">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-View%20Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
 <a href="https://www.linkedin.com/in/akshith-pola-b83936346/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+
 <a href="mailto:akshithpola36@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-</div>
+<br/><br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:172554,100:1E3A8A&height=110&section=footer" width="100%" />
 
-<div align="center">
-
-**Build with purpose. Engineer with discipline. Keep learning.**
+**Engineering with precision. Solving with logic. Building for scale.**
 
 </div>
